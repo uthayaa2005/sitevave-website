@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-condensed: "Bebas Neue", Impact, sans-serif;
+  --font-display: "Syne", sans-serif;
+  --font-body: "Figtree", sans-serif;
+
+  --animate-whatsapp-jump: whatsappJump 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+
+  @keyframes whatsappJump {
+    0%, 78%, 100% {
+      transform: translateY(0) scale(1);
+    }
+    84% {
+      transform: translateY(-10px) scale(1.03);
+    }
+    90% {
+      transform: translateY(0) scale(0.98);
+    }
+    95% {
+      transform: translateY(-5px) scale(1.01);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-body);
+    color: #071527;
+    background-color: #f2f7fc;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
